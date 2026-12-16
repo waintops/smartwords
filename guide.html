@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>使用指南｜疯狂单词背单词软件怎么用 · AI 精准学 · 看图记单词</title>
+  <meta name="description" content="疯狂单词使用指南：如何选词书与导入、AI 精准学、看图查词、单词播放机、游戏背单词、错词强化与学习报告。适合 KET、PET、四六级等备考用户快速上手。" />
+  <meta name="keywords" content="疯狂单词使用指南,背单词软件教程,AI精准学,看图背单词,单词播放机,KET,PET" />
+  <meta name="robots" content="index,follow" />
+  <meta name="theme-color" content="#07101f" />
+  <link rel="canonical" href="https://waintops.github.io/smartwords/guide.html" />
+  <link rel="icon" href="assets/icon.png" />
+  <link rel="apple-touch-icon" href="assets/icon.png" />
+  <style>
+    :root {
+      --bg: #07101f;
+      --panel: rgba(255,255,255,0.055);
+      --stroke: rgba(255,255,255,0.12);
+      --text: #f4f8ff;
+      --muted: #9aacc4;
+      --cyan: #3ec8ea;
+      --cyan-2: #7fe0f6;
+      --gold: #ffd66b;
+      --max: 860px;
+      --ease: cubic-bezier(.22,1,.36,1);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; color: var(--text);
+      background:
+        radial-gradient(900px 480px at 10% -10%, rgba(62,200,234,.2), transparent 55%),
+        radial-gradient(800px 420px at 95% 0%, rgba(127,147,255,.16), transparent 50%),
+        var(--bg);
+      font-family: "PingFang SC", "Noto Sans SC", -apple-system, BlinkMacSystemFont, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    .wrap { max-width: var(--max); margin: 0 auto; padding: 0 22px; }
+
+    .nav {
+      position: sticky; top: 0; z-index: 50;
+      backdrop-filter: blur(18px) saturate(140%);
+      -webkit-backdrop-filter: blur(18px) saturate(140%);
+      background: rgba(7,16,31,.86);
+      border-bottom: 1px solid var(--stroke);
+    }
+    .nav-inner {
+      max-width: 1160px; margin: 0 auto; padding: 14px 22px;
+      display: flex; align-items: center; gap: 16px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 700; }
+    .brand img {
+      width: 38px; height: 38px; border-radius: 11px;
+      box-shadow: 0 8px 22px rgba(62,200,234,.35);
+    }
+    .nav-links { margin-left: auto; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+    .nav-links a:not(.btn) {
+      color: var(--muted); font-size: 13px; padding: 8px 12px; border-radius: 999px;
+    }
+    .nav-links a:not(.btn):hover { color: var(--text); background: var(--panel); }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      border-radius: 999px; padding: 10px 16px; font-weight: 700; font-size: 13px;
+    }
+    .btn-primary {
+      color: #041018;
+      background: linear-gradient(135deg, var(--cyan-2), var(--cyan) 55%, #0891b2);
+      box-shadow: 0 10px 24px rgba(62,200,234,.3);
+    }
+    .btn-ghost {
+      border: 1px solid var(--stroke); background: rgba(255,255,255,.04); color: var(--text);
+    }
+
+    .hero { padding: 42px 0 18px; }
+    .kicker {
+      color: var(--cyan-2); font-size: 12px; font-weight: 700; letter-spacing: .14em; margin-bottom: 12px;
+    }
+    .hero h1 {
+      margin: 0 0 14px; font-size: clamp(28px, 5vw, 40px); letter-spacing: -.03em; line-height: 1.2;
+    }
+    .hero h1 span {
+      background: linear-gradient(120deg, var(--gold), #fff 45%, var(--cyan-2));
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    .hero > p { margin: 0 0 22px; color: var(--muted); font-size: 15px; line-height: 1.75; max-width: 58ch; }
+
+    .start {
+      display: grid; gap: 10px;
+      padding: 18px; border-radius: 20px; border: 1px solid var(--stroke);
+      background: linear-gradient(160deg, rgba(62,200,234,.1), rgba(255,255,255,.03));
+      margin-bottom: 22px;
+    }
+    .start h2 { margin: 0 0 4px; font-size: 15px; color: var(--gold); letter-spacing: .04em; }
+    .start ol { margin: 0; padding-left: 1.2em; color: #d7e4f7; font-size: 14px; line-height: 1.7; }
+    .start li + li { margin-top: 6px; }
+
+    .toc {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px;
+      margin-bottom: 28px;
+    }
+    .toc a {
+      display: grid; place-items: center; min-height: 44px; padding: 10px 8px;
+      border-radius: 12px; border: 1px solid var(--stroke);
+      background: rgba(255,255,255,.04); color: var(--muted); font-size: 13px; font-weight: 650; text-align: center;
+    }
+    .toc a:hover { color: var(--text); border-color: rgba(62,200,234,.35); background: rgba(62,200,234,.08); }
+    @media (max-width: 640px) {
+      .toc { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    section {
+      padding: 22px 0 8px; margin-bottom: 10px;
+      border-top: 1px solid var(--stroke);
+      scroll-margin-top: 72px;
+    }
+    section h2 {
+      display: flex; align-items: center; gap: 12px;
+      margin: 0 0 14px; font-size: clamp(20px, 3vw, 26px); letter-spacing: -.02em;
+    }
+    section h2 b {
+      flex: none; width: 36px; height: 36px; border-radius: 11px;
+      display: grid; place-items: center;
+      background: linear-gradient(140deg, #16346b, #245fc2);
+      color: var(--gold); font-size: 13px;
+    }
+    section h3 {
+      margin: 18px 0 8px; font-size: 16px; color: #e8f1ff;
+    }
+    section p, section li {
+      margin: 0 0 10px; color: #c9d7ea; font-size: 14px; line-height: 1.75;
+    }
+    section ol, section ul { margin: 0 0 10px; padding-left: 1.25em; }
+    section li + li { margin-top: 6px; }
+    section strong { color: #f0f6ff; }
+    .tip {
+      margin: 14px 0;
+      padding: 12px 14px;
+      border-left: 3px solid var(--gold);
+      border-radius: 0 14px 14px 0;
+      background: rgba(255,214,107,.08);
+      color: #dce7f7; font-size: 13px; line-height: 1.65;
+    }
+    .back {
+      display: inline-block; margin: 8px 0 4px; color: var(--cyan-2); font-size: 13px;
+    }
+    .back:hover { text-decoration: underline; }
+
+    details {
+      border-bottom: 1px solid var(--stroke);
+    }
+    summary {
+      padding: 12px 0; cursor: pointer; font-weight: 650; color: #e8f1ff; font-size: 14px;
+    }
+    details p { padding: 0 2px 12px; }
+
+    .help-box {
+      margin: 28px 0 40px; padding: 20px;
+      border-radius: 18px; border: 1px solid var(--stroke);
+      background: linear-gradient(135deg, rgba(62,200,234,.1), rgba(255,255,255,.03));
+    }
+    .help-box h2 { margin: 0 0 8px; font-size: 18px; }
+    .help-box p { margin: 0 0 8px; color: var(--muted); font-size: 14px; line-height: 1.7; }
+    .help-box a { color: var(--cyan-2); }
+
+    footer {
+      border-top: 1px solid var(--stroke);
+      padding: 28px 0 40px; color: var(--muted); font-size: 13px;
+    }
+    .foot {
+      display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; align-items: center;
+    }
+    .foot a:hover { color: var(--cyan-2); }
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/icon.png" width="38" height="38" alt="" />
+        <span>疯狂单词</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">首页</a>
+        <a href="history.html">发展历史</a>
+        <a class="btn btn-primary" href="https://apps.apple.com/cn/app/id1467348990" rel="noopener" target="_blank">App Store 下载</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <header class="hero">
+      <div class="kicker">USER GUIDE</div>
+      <h1>第一次用，<span>从这里开始</span></h1>
+      <p>底部有四个入口：「学习」安排今天的练习，「报告」回顾进度，「词典」随时查词，「我的」管理设置和订阅。</p>
+
+      <div class="start">
+        <h2>三步上手</h2>
+        <ol>
+          <li>在「学习」点「换书」，选好词书后点「设为当前」。</li>
+          <li>回到「AI 精准学」，点「开始今日学习」，试着回答第一题。</li>
+          <li>答完听发音、看图读记法。中途退出，下次点「继续学习」。</li>
+        </ol>
+      </div>
+
+      <nav class="toc" id="contents" aria-label="使用指南目录">
+        <a href="#books">选书与导入</a>
+        <a href="#learn">AI 精准学</a>
+        <a href="#dictionary">看图与查词</a>
+        <a href="#play">听词与游戏</a>
+        <a href="#review">强化与报告</a>
+        <a href="#help">设置与常见问题</a>
+      </nav>
+    </header>
+
+    <section id="books">
+      <h2><b>01</b>选一本适合你的词书</h2>
+      <h3>换书，或只看词表</h3>
+      <p>在「学习」点「换书」，按分类找词书。点书名可以先浏览单词；点右侧「设为当前」，状态变成「正在学习」才算切换成功。</p>
+      <p>返回首页，点词书进度环看全书，或分别点「待学」「正学」「已学」查看还没开始、正在巩固和已掌握的词。剩余天数是按学习进度估算的。</p>
+      <h3>把阅读材料变成自己的词书</h3>
+      <ol>
+        <li>点「换书」→「自建」→「新建书本」，输入书名，例如「本周阅读」，点「确定」。</li>
+        <li>点新书的书名，使用带加号的导入按钮，进入「单词导入」。</li>
+        <li>粘贴以逗号分隔的英文单词。也可以点「拍照识别」或从相册选图，框出需要的段落，识别后先校对拼写。</li>
+        <li>点「提交」，核对「单词匹配结果」，再点「添加」。回到词书选择页，将这本书「设为当前」。</li>
+      </ol>
+      <div class="tip"><strong>导入的词比预期少？</strong>「智能筛选」会过滤低于当前档位的词。想保留基础词，可以关闭筛选后重新识别，再检查拼写和匹配结果。</div>
+      <a class="back" href="#contents">返回目录 ↑</a>
+    </section>
+
+    <section id="learn">
+      <h2><b>02</b>跟着 AI 精准学安排一天</h2>
+      <p>「今日新词」和「今日复习」各有一条进度。点对应区域，可查看今天已经学过或复习过的词。这里看的是<strong>今天的任务</strong>，词书进度环看的是<strong>整本书</strong>。</p>
+      <h3>先学新词还是先复习？</h3>
+      <p>两项都有剩余时，轻点主按钮默认先复习。想换个顺序，长按主按钮，选择「先学新词」或「先去复习」。</p>
+      <p>任务进行中，按钮显示「继续学习」和剩余数量；完成后会显示「增量学习」。想多学一组再点，不需要额外加量也能结束今天的练习。</p>
+      <h3>答一道题，记住一个词</h3>
+      <ol>
+        <li><strong>先想。</strong>根据题目选择单词或词义、补全拼写。系统会根据答题情况调整练习内容。</li>
+        <li><strong>再找线索。</strong>想不起来时点「给点提示」。完全陌生的词可以点「观看答案」，先认识它。</li>
+        <li><strong>看讲解。</strong>点喇叭听发音，读释义和例句。有配图时，点图放大，对照分解和联想记法。</li>
+        <li><strong>回想一次。</strong>移开视线，自己说出词义、拼一遍单词，再点「下一个」。拿不准的词可以加进生词本。</li>
+      </ol>
+      <div class="tip"><strong>注意「跳过单词」：</strong>它会把这个词标为已掌握，不是暂时略过一道题。只是想看看答案，请用「观看答案」。</div>
+      <a class="back" href="#contents">返回目录 ↑</a>
+    </section>
+
+    <section id="dictionary">
+      <h2><b>03</b>看图、查词、收进生词本</h2>
+      <h3>试着查一次 rainbow</h3>
+      <p>打开底部「词典」，输入 rainbow，查看词条里的「记法」。点配图放大，先找图里的雨，再看彩虹像不像一张弓。把 rain 和 bow 连起来读，最后合上图，试着拼出 rainbow。</p>
+      <p>查其他词时，还可以对照例句、搭配和近反义词。不同词条的资料不一样；没有配图时，可以先听发音，再挑一句容易想象的例句。</p>
+      <h3>生词本和错词本有什么区别？</h3>
+      <p><strong>生词本</strong>收你主动收藏的词。点词条旁的加号加入，再点已收藏的标记可移出。想集中练习，回到「学习」→「换书」，找到「生词本」并设为当前。</p>
+      <p><strong>错词本</strong>由系统根据答题情况维护。想针对最近容易出错的词练一轮，可以直接用「更多玩法」里的「错词强化」。</p>
+      <h3>从一个单词找到更多关联词</h3>
+      <p>在词条里点星星图标进入「单词星空」，查看这个词的近义、反义和形似词。点选周围的词，选择「设为主词」，就能以它为中心继续探索。</p>
+      <p>如果词条有「练同根」入口，点它即可练习相关词根。也可以从「更多玩法」打开「词根词缀」，点词根看详解和同根词，再开始练习。</p>
+      <a class="back" href="#contents">返回目录 ↑</a>
+    </section>
+
+    <section id="play">
+      <h2><b>04</b>边听边记，或玩一局</h2>
+      <p>在「学习」找到「更多玩法」。入口没显示全时，左右滑动这一排图标。</p>
+      <h3>先选这一轮用哪些词</h3>
+      <p>点「更多玩法」右侧的「范围」，设置单词数量、筛选条件和排序。查看下方词表，确认有足够的词，再返回首页。</p>
+      <div class="tip">「范围」只影响从首页进入的单词播放机、游戏背单词、单词星空图和超能单词本。要改每日学习目标，请点旁边的「设置」。</div>
+      <h3>单词播放机 · 有空看，忙时听</h3>
+      <ol>
+        <li>点「单词播放机」进入「单词随身听」。打开播放列表选起点，点播放。想从第一词听起，可在恢复上次位置时点「从头开始」。</li>
+        <li>点「朗读设置」，分别勾选屏幕要「显示」和耳机里要「朗读」的内容。至少保留一项朗读；词条缺少的内容会自动跳过。</li>
+        <li>调节语速、播放模式和定时暂停。想听完一遍就停，选「顺序播完列表后暂停」。</li>
+        <li>听到带图的词，如 concert，在普通播放页就能对照插画。想看细节再点图放大；点右上角书本图标可查当前词。</li>
+      </ol>
+      <h3>游戏背单词 · 选一种挑战</h3>
+      <p><strong>挑战眼力：</strong>翻开两张牌，找出英文单词和对应的中文释义。例如翻到 ocean，就去找「海洋」。在规定时间内清空棋盘。</p>
+      <p><strong>单词冲刺：</strong>看清题目，在三条车道里选出对应词义的那一条。来不及辨认时，先用熟悉的词练习，再逐渐增加难度。</p>
+      <h3>超能单词本 · 打印出来练</h3>
+      <p>先在「范围」确认词表，再打开「超能单词本」，选择适合自测或抄写的版式，导出 PDF 后保存或打印。</p>
+      <a class="back" href="#contents">返回目录 ↑</a>
+    </section>
+
+    <section id="review">
+      <h2><b>05</b>找出薄弱词，看懂学习报告</h2>
+      <h3>反复答错，用「错词强化」</h3>
+      <p>从「更多玩法」进入，按题目练习易错词。答错后先对照正确答案，想想是拼写混淆还是词义记反。暂时没有可练的词，说明当前没有符合强化条件的词，可以先做今日学习。</p>
+      <h3>考前过一遍，用「极速刷词」</h3>
+      <p>看词先回想，再核对释义，按实际情况选「掌握」「模糊」或「不会」。评分会更新熟练度；刚看完答案才想起来的词，建议先选「模糊」。</p>
+      <h3>打开底部「报告」，看三个问题</h3>
+      <p><strong>今天还差多少？</strong>看「今日目标」。打开「学习日历」，可以回看某天的学习情况和词表。</p>
+      <p><strong>整本书学到哪儿了？</strong>看「词书结构」，点图例查看对应词表。熟练度 0 为待学，1 至 8 为正学，9 为已学。</p>
+      <p><strong>最近节奏合适吗？</strong>对照「学习节奏」里的学习时长和完成度。如果连续几天都很难完成，可以先调低每日目标。</p>
+      <a class="back" href="#contents">返回目录 ↑</a>
+    </section>
+
+    <section id="help">
+      <h2><b>06</b>设置与常见问题</h2>
+      <p>点「更多玩法」旁的「设置」，或进入「我的」→「参数设置」，调整学习参数与皮肤。点首页头像可改昵称和头像，点打卡信息可查看「坚持与分享」。</p>
+      <details>
+        <summary>播放列表为空，或游戏提示词不够？</summary>
+        <p>回到「学习」→「更多玩法」→「范围」，放宽筛选条件、增加取词数量，看预览里有多少词。如果仍为空，检查当前词书是否有单词，或换一本书再试。</p>
+      </details>
+      <details>
+        <summary>怎样在 iPhone 和 iPad 之间接着学？</summary>
+        <p>两台设备使用同一 Apple 账户登录 iCloud，并允许疯狂单词使用 iCloud。保持联网，等数据同步后再在另一台设备打开应用，确认词书和进度。同步可能需要一点时间。</p>
+      </details>
+      <details>
+        <summary>钻石有什么用？在哪里查看？</summary>
+        <p>点首页的战力与钻石区域，或在「报告」里查看「成长与经验」。答题、完成任务可获得钻石。部分功能或网络音频会消耗钻石，具体以界面提示为准。可在「我的」→「订阅软件」查看白金用户权益。</p>
+      </details>
+      <details>
+        <summary>怎么提交词库或反馈词条问题？</summary>
+        <p>整理好的词库可以从「我的」→「提交词库」发送。发现拼写、释义或配图有误，请通过「意见反馈」附上单词、词书名称和问题截图。</p>
+      </details>
+      <a class="back" href="#contents">返回目录 ↑</a>
+    </section>
+
+    <div class="help-box">
+      <h2>还需要帮助？</h2>
+      <p>打开 App 内「我的」→「在线客服」或「意见反馈」。描述问题时，请附上「版本信息」里的版本号、设备型号和操作步骤。</p>
+      <p>微信：wainsoft　·　邮箱：<a href="mailto:95625035@qq.com">95625035@qq.com</a>　·　网站：<a href="https://wainsoft.com" rel="noopener" target="_blank">wainsoft.com</a></p>
+      <p style="margin-top:14px">
+        <a class="btn btn-primary" href="https://apps.apple.com/cn/app/id1467348990" rel="noopener" target="_blank">App Store 下载</a>
+      </p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <div>
+        <a class="btn btn-ghost" href="index.html">← 返回宣传首页</a>
+      </div>
+      <div>
+        <a href="history.html">发展历史</a>
+        ·
+        <a href="https://wainsoft.com" rel="noopener" target="_blank">wainsoft.com</a>
+      </div>
+      <div>© Wainsoft · 疯狂单词 · 始于 1999</div>
+    </div>
+  </footer>
+</body>
+</html>

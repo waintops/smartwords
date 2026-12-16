@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>发展历史｜疯狂单词背单词软件 · 媒体评价 · 1999 至今</title>
+  <meta name="description" content="疯狂单词发展历史与媒体评价：始于 1999，荣获全国优秀共享软件等多项奖项，新浪下载突破百万；2011 年出版联想记忆词书，2018 年推出 iOS 背单词 App。" />
+  <meta name="keywords" content="疯狂单词历史,背单词软件,全国优秀共享软件,WordsLover,智能背单词" />
+  <meta name="robots" content="index,follow" />
+  <meta name="theme-color" content="#07101f" />
+  <link rel="canonical" href="https://waintops.github.io/smartwords/history.html" />
+  <link rel="icon" href="assets/icon.png" />
+  <link rel="apple-touch-icon" href="assets/icon.png" />
+  <style>
+    :root {
+      --bg: #07101f;
+      --panel: rgba(255,255,255,0.055);
+      --stroke: rgba(255,255,255,0.12);
+      --text: #f4f8ff;
+      --muted: #9aacc4;
+      --cyan: #3ec8ea;
+      --cyan-2: #7fe0f6;
+      --gold: #ffd66b;
+      --indigo: #7f93ff;
+      --max: 860px;
+      --ease: cubic-bezier(.22,1,.36,1);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; color: var(--text);
+      background:
+        radial-gradient(900px 480px at 10% -10%, rgba(62,200,234,.2), transparent 55%),
+        radial-gradient(800px 420px at 95% 0%, rgba(127,147,255,.16), transparent 50%),
+        var(--bg);
+      font-family: "PingFang SC", "Noto Sans SC", -apple-system, BlinkMacSystemFont, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    .wrap { max-width: var(--max); margin: 0 auto; padding: 0 22px; }
+
+    .nav {
+      position: sticky; top: 0; z-index: 50;
+      backdrop-filter: blur(18px) saturate(140%);
+      -webkit-backdrop-filter: blur(18px) saturate(140%);
+      background: rgba(7,16,31,.86);
+      border-bottom: 1px solid var(--stroke);
+    }
+    .nav-inner {
+      max-width: 1160px; margin: 0 auto; padding: 14px 22px;
+      display: flex; align-items: center; gap: 16px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 700; }
+    .brand img {
+      width: 38px; height: 38px; border-radius: 11px;
+      box-shadow: 0 8px 22px rgba(62,200,234,.35);
+    }
+    .nav-links { margin-left: auto; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+    .nav-links a:not(.btn) {
+      color: var(--muted); font-size: 13px; padding: 8px 12px; border-radius: 999px;
+    }
+    .nav-links a:not(.btn):hover { color: var(--text); background: var(--panel); }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      border-radius: 999px; padding: 10px 16px; font-weight: 700; font-size: 13px;
+    }
+    .btn-primary {
+      color: #041018;
+      background: linear-gradient(135deg, var(--cyan-2), var(--cyan) 55%, #0891b2);
+      box-shadow: 0 10px 24px rgba(62,200,234,.3);
+    }
+    .btn-ghost {
+      border: 1px solid var(--stroke); background: rgba(255,255,255,.04); color: var(--text);
+    }
+
+    .hero {
+      padding: 48px 0 28px;
+    }
+    .kicker {
+      color: var(--cyan-2); font-size: 12px; font-weight: 700; letter-spacing: .14em; margin-bottom: 12px;
+    }
+    .hero h1 {
+      margin: 0 0 14px; font-size: clamp(28px, 5vw, 42px); letter-spacing: -.03em; line-height: 1.2;
+    }
+    .hero h1 span {
+      background: linear-gradient(120deg, var(--gold), #fff 45%, var(--cyan-2));
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    .hero p { margin: 0; color: var(--muted); font-size: 15px; line-height: 1.75; max-width: 62ch; }
+
+    .stats {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px;
+      margin: 28px 0 8px;
+    }
+    .stat {
+      padding: 16px 14px; border-radius: 18px; border: 1px solid var(--stroke);
+      background: linear-gradient(160deg, rgba(255,255,255,.07), rgba(255,255,255,.02));
+    }
+    .stat b { display: block; font-size: 20px; margin-bottom: 4px; letter-spacing: -.02em; }
+    .stat span { color: var(--muted); font-size: 12px; line-height: 1.4; }
+    @media (max-width: 640px) {
+      .stats { grid-template-columns: 1fr; }
+    }
+
+    .timeline {
+      position: relative; padding: 18px 0 64px;
+    }
+    .timeline::before {
+      content: ""; position: absolute; left: 11px; top: 8px; bottom: 40px; width: 2px;
+      background: linear-gradient(180deg, rgba(62,200,234,.55), rgba(127,147,255,.15));
+    }
+    @media (min-width: 720px) {
+      .timeline::before { left: 27px; }
+    }
+
+    .item {
+      position: relative;
+      margin: 0 0 14px; padding: 18px 18px 18px 42px;
+      border-radius: 20px; border: 1px solid var(--stroke);
+      background: linear-gradient(160deg, rgba(255,255,255,.06), rgba(255,255,255,.02));
+    }
+    @media (min-width: 720px) {
+      .item { padding-left: 64px; }
+    }
+    .item::before {
+      content: ""; position: absolute; left: 5px; top: 26px;
+      width: 14px; height: 14px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--gold), var(--cyan));
+      box-shadow: 0 0 0 4px rgba(7,16,31,.9), 0 0 18px rgba(62,200,234,.35);
+    }
+    @media (min-width: 720px) {
+      .item::before { left: 21px; }
+    }
+    .item .src {
+      display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: baseline;
+      margin-bottom: 8px;
+    }
+    .item .n {
+      color: var(--gold); font-size: 12px; font-weight: 800; letter-spacing: .08em;
+    }
+    .item h2 {
+      margin: 0; font-size: 16px; font-weight: 750; letter-spacing: -.01em;
+    }
+    .item .year {
+      color: var(--cyan-2); font-size: 12px; font-weight: 650;
+    }
+    .item p {
+      margin: 0 0 8px; color: #c9d7ea; font-size: 14px; line-height: 1.75;
+    }
+    .item p:last-child { margin-bottom: 0; }
+    .item .note {
+      color: var(--muted); font-size: 13px; padding-top: 4px;
+      border-top: 1px dashed rgba(255,255,255,.1); margin-top: 10px;
+    }
+    .item .book-shot {
+      margin-top: 14px; border-radius: 14px; overflow: hidden;
+      border: 1px solid rgba(255,255,255,.12);
+    }
+    .item .book-shot img { width: 100%; display: block; }
+    .item ul {
+      margin: 8px 0 0; padding-left: 1.15em; color: #c9d7ea; font-size: 14px; line-height: 1.7;
+    }
+    .item li { margin: 0 0 4px; }
+
+    footer {
+      border-top: 1px solid var(--stroke);
+      padding: 28px 0 40px; color: var(--muted); font-size: 13px;
+    }
+    .foot {
+      display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; align-items: center;
+    }
+    .foot a:hover { color: var(--cyan-2); }
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/icon.png" width="38" height="38" alt="" />
+        <span>疯狂单词</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">首页</a>
+        <a href="guide.html">使用指南</a>
+        <a href="index.html#film">预览片</a>
+        <a class="btn btn-primary" href="https://apps.apple.com/cn/app/id1467348990" rel="noopener" target="_blank">App Store 下载</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <header class="hero">
+      <div class="kicker">SINCE 1999 · HISTORY</div>
+      <h1>发展历史与<span>媒体评价</span></h1>
+      <p>
+        疯狂单词历时多年的人工智能研究，结合记忆心理学、艾宾浩斯记忆曲线与自适应反馈算法，
+        在总结数十种传统速记法的基础上，首创智能单词联想与学习安排系统。从共享软件时代的媒体推荐，
+        到 2011 年出版联想记忆词书，再到 2018 年推出 iOS 版，一路把「看图、听音、玩着记」带到更多人手里。
+      </p>
+      <div class="stats">
+        <div class="stat"><b>始于 1999</b><span>智能背单词一路走来</span></div>
+        <div class="stat"><b>2011 出书</b><span>机械工业出版社 · CET 词书</span></div>
+        <div class="stat"><b>2018 iOS</b><span>正式登陆 App Store</span></div>
+      </div>
+    </header>
+
+    <section class="timeline" aria-label="历史评价列表">
+      <article class="item">
+        <div class="src"><span class="n">01</span><h2>《程序员》杂志</h2><span class="year">2001 · 第 4 期</span></div>
+        <p>2001 年第四期第 20 页重点介绍。疯狂单词被评为全国优秀共享软件（共 20 名），是唯一一款教育类软件获奖。作者唐杰在首届全国优秀共享软件及自由软件评选中被授予优秀开发者称号。</p>
+      </article>
+
+      <article class="item">
+        <div class="src"><span class="n">02</span><h2>中国软件网</h2></div>
+        <p>《疯狂单词》软件下载共 184,458 次，排名第一位。</p>
+      </article>
+
+      <article class="item">
+        <div class="src"><span class="n">03</span><h2>新浪网</h2></div>
+        <p>疯狂单词下载突破百万，是下载量最多的教育软件之一（报道数据约 1,040,138 次）。</p>
+        <p>评价提到：软件智能程度高，学什么、怎样学由系统安排；可按熟悉程度自动分级，并提供多种学习方式与全程语音 TTS；词库覆盖从小学到专业英语，也可自建词库。</p>
+        <p class="note">点评：提供的各种记忆方法足以满足各类学生口味；允许未注册用户使用绝大部分功能。</p>
+      </article>
+
+      <article class="item">
+        <div class="src"><span class="n">04</span><h2>《软件世界》</h2></div>
+        <p>在常见单词学习软件中，很少有像 WordsLover 这样的大手笔。最大特点是带有语音功能，不仅帮助拼写与释义，也能纠正发音；经常模仿练习，听力会得到迅速提高。蕴含的丰富功能和练习方法值得挖掘。</p>
+      </article>
+
+      <article class="item">
+        <div class="src"><span class="n">05</span><h2>深圳热线网</h2></div>
+        <p>使用后无比赞叹。并提到这款优秀软件诞生的原因，却源自作者「偷懒」的想法——科技发展常常建立在让事情更省力的愿望之上。</p>
+      </article>
+
+      <article class="item">
+        <div class="src"><span class="n">06</span><h2>《电脑报》</h2></div>
+        <p>采用全新智能化系统内核：词汇量自动估测、难度自动进级、效果自动复习、熟练度随机取词等，解决「从何开始、如何保持兴趣、何时复习」等难题。系统根据用户情况安排学习进程。</p>
+        <p class="note">评测室点评：极为优秀的教学软件以免费形式发放，特别推荐。</p>
+      </article>
+
+      <article class="item">
+        <div class="src"><span class="n">07</span><h2>《齐鲁晚报》</h2></div>
+        <p>在总结数十种传统速记法基础上，结合计算机 AI 技术，首创 WY 单词记忆智能系统，将机器学习专家系统中的部分模型应用于单词记忆，并取得成功；经过一年多用户测试，被公认为智能化程度很高的单词记忆软件。</p>
+      </article>
+
+      <article class="item">
+        <div class="src"><span class="n">08</span><h2>《数字生活》杂志</h2><span class="year">2000 · 第 8 期</span></div>
+        <p>「网民武馆」栏目（61 页）推荐：能帮助短时间内突击词汇量的复习工具，词库全面；并提到配套屏保与「妙手取词」插件，可把取词结果导入继续学习。</p>
+      </article>
+
+      <article class="item">
+        <div class="src"><span class="n">09</span><h2>《中国电脑教育报》</h2></div>
+        <p>报道「背单词也疯狂」：用更轻松的方法帮助高效记忆；在见到 WordsLover 之前，很难想到记单词也可以其乐无穷。</p>
+      </article>
+
+      <article class="item">
+        <div class="src"><span class="n">10</span><h2>网易</h2></div>
+        <p>用户评价中，约 67% 称该软件很好，7% 称好。</p>
+      </article>
+
+      <article class="item">
+        <div class="src"><span class="n">11</span><h2>海阔天空下载</h2></div>
+        <p>教育教学类软件下载中总是排在第一位；在所有国产软件下载排行中经常位于前十。</p>
+      </article>
+
+      <article class="item">
+        <div class="src"><span class="n">12</span><h2>世纪龙</h2><span class="year">2002</span></div>
+        <p>疯狂单词 2002 V1.70 下载排前八位。</p>
+      </article>
+
+      <article class="item">
+        <div class="src"><span class="n">13</span><h2>中国共享软件注册中心</h2><span class="year">2002</span></div>
+        <p>首页推荐疯狂单词 2002 V1.70 为精彩共享软件。</p>
+      </article>
+
+      <article class="item">
+        <div class="src"><span class="n">14</span><h2>上海热线</h2></div>
+        <p>评价疯狂单词为五星级下载软件。</p>
+      </article>
+
+      <article class="item">
+        <div class="src"><span class="n">15</span><h2>《电脑爱好者》杂志</h2></div>
+        <p>将疯狂单词收录于随刊光盘中。</p>
+      </article>
+
+      <article class="item">
+        <div class="src"><span class="n">16</span><h2>《电脑报》· 编程大师</h2><span class="year">2002.07</span></div>
+        <p>2002 年 7 月将疯狂单词及作者收录于《编程大师 Delphi 6 编程实例精选》一书（约第 96 页）并含光盘。</p>
+      </article>
+
+      <article class="item">
+        <div class="src"><span class="n">17</span><h2>CHIP《新电脑》</h2><span class="year">2003 · 第 7 期</span></div>
+        <p>评为「挑战记忆极限」编辑推荐学习软件。测评后推出的十佳软件中，特别推荐三款学习软件：轻轻松松背单词 II、新东方背单词 II，以及共享版《疯狂单词 2003》——是其中唯一一款共享软件。</p>
+      </article>
+
+      <article class="item">
+        <div class="src"><span class="n">18</span><h2>CHIP《新电脑》四周年特刊</h2><span class="year">2004 · 第 4 期</span></div>
+        <p>推荐并收录七星阁三款软件。</p>
+      </article>
+
+      <article class="item">
+        <div class="src"><span class="n">19</span><h2>《电脑知识与技术》</h2><span class="year">2006.04</span></div>
+        <p>报道疯狂单词并收录软件至光盘。编辑点评：具有先进的真人语音技术，集成从小学到专业英语的数百个词汇库；新增 MP3 制作与歌词导出，把播放器变成可视学习机。</p>
+      </article>
+
+      <article class="item">
+        <div class="src"><span class="n">20</span><h2>出版「随时随地记单词」系列词书</h2><span class="year">2011</span></div>
+        <p>
+          北外一线教学力量参与，借助疯狂单词智能联想引擎，推出纸质词汇记忆书，把软件里的联想记法写成可随身携带的宝典。
+          首创三维立体联想（纵向主线、横向拓展、深度挖掘），并独创「一猜 · 二记 · 三联想」学习模式。
+          出版社：<strong>机械工业出版社</strong>；主编：<strong>唐杰</strong>。
+        </p>
+        <ul>
+          <li>《随时随地记单词 ·「疯狂单词」超智能联想记忆 CET-4 词汇》——面向初、中级学习者，精讲约 4500 词，附赠 CET-4 光盘版软件（约 291 页）</li>
+          <li>《随时随地记单词 ·「疯狂单词」超智能联想记忆 CET-6 词汇》——面向中、高级学习者，精讲约 3500 词，附赠 CET-6 光盘版软件（约 390 页）</li>
+        </ul>
+        <p class="note">资料整理自早期官网 Books 页：电脑智慧与人脑记忆结合，一本在手，进级无忧。</p>
+        <div class="book-shot">
+          <img src="assets/word-series-banner.jpg" width="960" height="336" alt="疯狂单词随时随地记单词系列图书" loading="lazy" />
+        </div>
+      </article>
+
+      <article class="item">
+        <div class="src"><span class="n">21</span><h2>推出 iOS 手机版</h2><span class="year">2018</span></div>
+        <p>
+          2018 年，疯狂单词正式登陆 Apple App Store，把沿用多年的智能学习引擎与海量联想插画带到 iPhone / iPad。
+          用户可在手机上完成看图记法、AI 精准学、单词播放机与游戏复习，让碎片时间也能认真背词。
+        </p>
+        <p class="note">
+          现可于 App Store 搜索「疯狂单词」，或打开
+          <a href="https://apps.apple.com/cn/app/id1467348990" rel="noopener" target="_blank" style="color:var(--cyan-2)">apps.apple.com/cn/app/id1467348990</a>
+          免费下载。
+        </p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <div>
+        <a class="btn btn-ghost" href="index.html">← 返回宣传首页</a>
+      </div>
+      <div>
+        <a href="https://wainsoft.com" rel="noopener" target="_blank">wainsoft.com</a>
+        ·
+        <a href="mailto:95625035@qq.com">95625035@qq.com</a>
+        · 微信 wainsoft
+      </div>
+      <div>© Wainsoft · 疯狂单词 · 始于 1999</div>
+    </div>
+  </footer>
+</body>
+</html>
