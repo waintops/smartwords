@@ -20,10 +20,9 @@ crazywords-site/
 2. 确保 `index.html` 与 `assets/` 的相对路径不变，且 `assets/preview.mp4` 一并上传。
 3. 浏览器打开对应地址即可。
 
-推荐域名示例：
+当前上线地址：
 
-- `https://wainsoft.com/`
-- `https://wainsoft.com/words/`
+- `https://waintops.github.io/smartwords/`
 
 ## 本地预览
 
@@ -41,4 +40,4 @@ python3 serve.py --port 8088
 
 - App Store 链接：`https://apps.apple.com/cn/app/id1467348990`
 - 预览视频约 2.7MB，H.264 + AAC 配乐，适合网页加载
-- SEO：首页已含 keywords / Open Graph / JSON-LD；`canonical` 与 `og:image` 默认按 `https://wainsoft.com/`。若实际上传到子目录，请改成真实绝对地址。
+- SEO：首页已含 keywords / Open Graph / JSON-LD；`canonical` 与 `og:image` 指向 `https://waintops.github.io/smartwords/`。
